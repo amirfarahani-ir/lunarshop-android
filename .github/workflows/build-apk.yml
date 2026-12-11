@@ -24,24 +24,19 @@ jobs:
 
     - name: Setup Android SDK
       uses: android-actions/setup-android@v3
-      with:
-        api-versions: 34
-
-    - name: Create Gradle wrapper
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y gradle
-        gradle wrapper --gradle-version=8.5 --distribution-type=bin
 
     - name: Grant execute permission for gradlew
       run: chmod +x ./gradlew
 
-    - name: Build APK
+    - name: Create local.properties
       run: |
-        ./gradlew assembleDebug \
-          -PWOOCOMMERCE_BASE_URL="${{ secrets.WOOCOMMERCE_BASE_URL }}" \
-          -PWOOCOMMERCE_CONSUMER_KEY="${{ secrets.WOOCOMMERCE_CONSUMER_KEY }}" \
-          -PWOOCOMMERCE_CONSUMER_SECRET="${{ secrets.WOOCOMMERCE_CONSUMER_SECRET }}"
+        echo "sdk.dir=$ANDROID_HOME" > local.properties
+        echo "WOOCOMMERCE_BASE_URL=${{ secrets.WOOCOMMERCE_BASE_URL }}" >> local.properties
+        echo "WOOCOMMERCE_CONSUMER_KEY=${{ secrets.WOOCOMMERCE_CONSUMER_KEY }}" >> local.properties
+        echo "WOOCOMMERCE_CONSUMER_SECRET=${{ secrets.WOOCOMMERCE_CONSUMER_SECRET }}" >> local.properties
+
+    - name: Build APK
+      run: ./gradlew assembleDebug --stacktrace
 
     - name: Upload APK to artifacts
       if: success()
