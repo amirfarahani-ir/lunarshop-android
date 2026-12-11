@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">لونارشاپ</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_categories">دسته‌بندی</string>
+    <string name="nav_cart">سبد خرید</string>
+    <string name="nav_profile">پروفایل</string>
+    
+    <!-- General -->
+    <string name="loading">در حال بارگذاری…</string>
+    <string name="error">خطا</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="back">بازگشت</string>
+    <string name="search">جستجو</string>
+    
+    <!-- Product -->
+    <string name="add_to_cart">افزودن به سبد</string>
+    <string name="in_stock">موجود</string>
+    <string name="out_of_stock">ناموجود</string>
+    <string name="price">قیمت</string>
+    <string name="discount">تخفیف</string>
+    
+    <!-- Cart -->
+    <string name="cart_empty">سبد خرید شما خالی است</string>
+    <string name="total">مجموع</string>
+    <string name="checkout">تکمیل خرید</string>
+    <string name="remove">حذف</string>
+    
+    <!-- Profile -->
+    <string name="profile">پروفایل</string>
+    <string name="login">ورود</string>
+    <string name="register">ثبت‌نام</string>
+    <string name="logout">خروج</string>
+    <string name="my_orders">سفارشات من</string>
+    <string name="my_addresses">آدرس‌های من</string>
+    <string name="guest_welcome">به لونارشاپ خوش آمدید</string>
+    <string name="please_login">لطفا برای دسترسی به امکانات بیشتر وارد شوید</string>
+    <string name="favorite_products">محصولات مورد علاقه</string>
+    <string name="addresses">آدرس‌های من</string>
+    <string name="payment_methods">روش‌های پرداخت</string>
+    <string name="settings">تنظیمات</string>
+    <string name="support">پشتیبانی</string>
+    
+    <!-- Auth Screens -->
+    <string name="email">ایمیل</string>
+    <string name="password">رمز عبور</string>
+    <string name="confirm_password">تکرار رمز عبور</string>
+    <string name="first_name">نام</string>
+    <string name="last_name">نام خانوادگی</string>
+    <string name="username">نام کاربری</string>
+    <string name="forgot_password">فراموشی رمز عبور</string>
+    <string name="welcome">خوش آمدید</string>
+    <string name="create_account">ایجاد حساب کاربری</string>
+    <string name="already_have_account">حساب کاربری دارید؟</string>
+    <string name="dont_have_account">حساب کاربری ندارید؟</string>
+    
+    <!-- Checkout Screen -->
+    <string name="billing_details">اطلاعات صورت‌حساب</string>
+    <string name="address">آدرس</string>
+    <string name="city">شهر</string>
+    <string name="state">استان</string>
+    <string name="postcode">کد پستی</string>
+    <string name="phone">تلفن</string>
+    <string name="order_notes">یادداشت سفارش</string>
+    <string name="order_summary">خلاصه سفارش</string>
+    <string name="payment_method">روش پرداخت</string>
+    <string name="place_order">ثبت سفارش</string>
+    <string name="cash_on_delivery">پرداخت در محل</string>
+    
+    <!-- Orders Screen -->
+    <string name="orders">سفارشات</string>
+    <string name="order_number">سفارش #%1$d</string>
+    <string name="order_status">وضعیت</string>
+    <string name="order_total">مجموع</string>
+    <string name="order_items">تعداد اقلام</string>
+    <string name="no_orders">سفارشی ثبت نشده است</string>
+</resources>
